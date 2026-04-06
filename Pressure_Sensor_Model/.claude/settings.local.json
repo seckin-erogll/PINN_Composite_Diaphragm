@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(python3:*)",
+      "Bash(ls -la *.py)",
+      "Bash(grep -n File.*training.py /tmp/claude-1000/-home-seckin-Desktop-MEMS-Viscosity-Measurement-Pressure-Sensor-Model/f4c52b73-3b50-4775-bca2-1243e130dfa6/tasks/b8n338nhu.output)",
+      "Bash(python training.py)",
+      "Bash(timeout 120 python -c \":)",
+      "Bash(timeout 120 python -c \"\nfrom training import load_dataset, records_to_tensors, atik_w0, get_props\nprint\\('Imports OK'\\)\n\" 2>&1)",
+      "Bash(python:*)",
+      "Bash(xargs kill:*)",
+      "Skill(update-config)"
+    ]
+  }
+}
